@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\josea\\Documents\\Proyectos\\prjAPI4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84F91F7B-445E-4EE6-A958-AD39DC59F7A2}|prjAPI4\\prjAPI4.csproj|c:\\users\\josea\\documents\\proyectos\\prjapi4\\prjapi4\\data\\clscatempleadosdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84F91F7B-445E-4EE6-A958-AD39DC59F7A2}|prjAPI4\\prjAPI4.csproj|solutionrelative:prjapi4\\data\\clscatempleadosdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84F91F7B-445E-4EE6-A958-AD39DC59F7A2}|prjAPI4\\prjAPI4.csproj|c:\\users\\josea\\documents\\proyectos\\prjapi4\\prjapi4\\models\\catempleados\\clscatempleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84F91F7B-445E-4EE6-A958-AD39DC59F7A2}|prjAPI4\\prjAPI4.csproj|solutionrelative:prjapi4\\models\\catempleados\\clscatempleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84F91F7B-445E-4EE6-A958-AD39DC59F7A2}|prjAPI4\\prjAPI4.csproj|c:\\users\\josea\\documents\\proyectos\\prjapi4\\prjapi4\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{84F91F7B-445E-4EE6-A958-AD39DC59F7A2}|prjAPI4\\prjAPI4.csproj|solutionrelative:prjapi4\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84F91F7B-445E-4EE6-A958-AD39DC59F7A2}|prjAPI4\\prjAPI4.csproj|c:\\users\\josea\\documents\\proyectos\\prjapi4\\prjapi4\\controllers\\empleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84F91F7B-445E-4EE6-A958-AD39DC59F7A2}|prjAPI4\\prjAPI4.csproj|solutionrelative:prjapi4\\controllers\\empleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84F91F7B-445E-4EE6-A958-AD39DC59F7A2}|prjAPI4\\prjAPI4.csproj|c:\\users\\josea\\documents\\proyectos\\prjapi4\\prjapi4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84F91F7B-445E-4EE6-A958-AD39DC59F7A2}|prjAPI4\\prjAPI4.csproj|solutionrelative:prjapi4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmpleadoController.cs",
+              "DocumentMoniker": "C:\\Users\\josea\\Documents\\Proyectos\\prjAPI4\\prjAPI4\\Controllers\\EmpleadoController.cs",
+              "RelativeDocumentMoniker": "prjAPI4\\Controllers\\EmpleadoController.cs",
+              "ToolTip": "C:\\Users\\josea\\Documents\\Proyectos\\prjAPI4\\prjAPI4\\Controllers\\EmpleadoController.cs",
+              "RelativeToolTip": "prjAPI4\\Controllers\\EmpleadoController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwCgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T02:08:29.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\josea\\Documents\\Proyectos\\prjAPI4\\prjAPI4\\Program.cs",
+              "RelativeDocumentMoniker": "prjAPI4\\Program.cs",
+              "ToolTip": "C:\\Users\\josea\\Documents\\Proyectos\\prjAPI4\\prjAPI4\\Program.cs",
+              "RelativeToolTip": "prjAPI4\\Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwCgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T02:01:37.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\josea\\Documents\\Proyectos\\prjAPI4\\prjAPI4\\appsettings.json",
+              "RelativeDocumentMoniker": "prjAPI4\\appsettings.json",
+              "ToolTip": "C:\\Users\\josea\\Documents\\Proyectos\\prjAPI4\\prjAPI4\\appsettings.json",
+              "RelativeToolTip": "prjAPI4\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-27T01:03:19.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "clsCatEmpleados.cs",
+              "DocumentMoniker": "C:\\Users\\josea\\Documents\\Proyectos\\prjAPI4\\prjAPI4\\Models\\catEmpleados\\clsCatEmpleados.cs",
+              "RelativeDocumentMoniker": "prjAPI4\\Models\\catEmpleados\\clsCatEmpleados.cs",
+              "ToolTip": "C:\\Users\\josea\\Documents\\Proyectos\\prjAPI4\\prjAPI4\\Models\\catEmpleados\\clsCatEmpleados.cs",
+              "RelativeToolTip": "prjAPI4\\Models\\catEmpleados\\clsCatEmpleados.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T02:53:15.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "clsCatEmpleadosData.cs",
+              "DocumentMoniker": "C:\\Users\\josea\\Documents\\Proyectos\\prjAPI4\\prjAPI4\\Data\\clsCatEmpleadosData.cs",
+              "RelativeDocumentMoniker": "prjAPI4\\Data\\clsCatEmpleadosData.cs",
+              "ToolTip": "C:\\Users\\josea\\Documents\\Proyectos\\prjAPI4\\prjAPI4\\Data\\clsCatEmpleadosData.cs",
+              "RelativeToolTip": "prjAPI4\\Data\\clsCatEmpleadosData.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAkwEwAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T02:52:17.956Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
